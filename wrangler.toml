@@ -1,0 +1,10 @@
+name = "muse-research-site"
+compatibility_date = "2025-06-01"
+
+routes = [
+  { pattern = "keaimiao.dpdns.org", custom_domain = true }
+]
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
